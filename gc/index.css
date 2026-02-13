@@ -1,0 +1,84 @@
+body {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12pt;
+}
+
+#finalgradetable {
+    background-color: white;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.gt td, th {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+.gt th {
+    background-color: black;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
+
+#canv {
+    border: 1px solid black;
+    background-color: white;
+}
+
+td {
+    vertical-align: top;
+    /* height: auto; */
+    position: relative;
+}
+
+td > fieldset {
+    /* position: absolute; */
+}
+    
+
+.nobr {
+    white-space: nowrap;
+    display: inline;
+}
+
+#calc {
+    font-weight: bold;
+    padding: 1.5vh 1.5vw 1.5vh 1.5vw;
+}
+
+legend {
+    font-weight: bold;
+}
+
+#fs_inputs {
+    background-color: papayawhip;
+}
+
+#fs_curve {
+    background-color: mistyrose;
+}
+
+#fs_studentgrades {
+    background-color: honeydew;
+}
+
+#fs_calcstuff {
+    background-color: lavender;
+}
+
+#fs_results {
+    background-color: azure;
+}
+
+#fs_vars {
+    background-color: powderblue;
+}
+
+#fs_curvedgrades {
+    background-color: #d8fbd8;
+}

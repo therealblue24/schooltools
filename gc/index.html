@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <title>Grade Curver</title>
+    </head>
+    <body>
+        <script src="index.js"></script>
+        <h1>Grade Curver</h1>
+        <fieldset id="fs_inputs"><legend>Inputs</legend><table><tr>
+            <td>
+                <fieldset id="fs_studentgrades">
+                    <legend>Student Grades</legend>
+                    <textarea id="grades" rows="8" cols="40" placeholder="Enter student grades here"></textarea>
+                    <!-- <textarea id="naughty_list" rows="8" cols="40" placeholder="Enter naughty students here"></textarea> -->
+                </fieldset>
+            </td>
+            <td>
+                <fieldset id="fs_calcstuff">
+                    <legend>Calculation stuff</legend>
+                    <label for="avg_method">Averaging method:</label>
+                    <select id="avg_method">
+                        <option value="mean">Mean</option>
+                        <option value="median" selected>Median</option>
+                        <option value="meanmed">Mean-Median</option>
+                    </select>
+                    <text>;</text>
+                    <label for="outlier">Outlier method:</label>
+                    <select id="outlier">
+                        <option value="none" selected>None</option>
+                        <option value="stat">Statistical</option>
+                    </select>
+                    <text>;</text>
+                    <label for="outlier_factor">Outlier filtering intensity:</label>
+                    <input id="outlier_factor" type="number" min="1" max="10" placeholder="1"></input>
+                    <br>
+                    <label for="avg_percent">Wanted class average (%):</label>
+                    <input id="avg_percent" type="number" min="0" max="100" placeholder="70"></input>
+                    <text>;</text>
+                    <label for="min_percent">Minimum grade (%):</label>
+                    <input id="min_percent" type="number" min="0" max="100" placeholder="0"></input>
+                </fieldset>
+               <button id="calc">Calculate!</button>
+           </td>
+        </tr></table></fieldset>
+        
+        <br>
+
+
+        <fieldset id="fs_results"><legend>Results</legend><table><tr>
+
+            <td>
+                <table><tr>
+                    <td>
+                        <fieldset id="fs_vars">
+                            <legend>Variables</legend>
+                            <label for="output_k">Gain <var>k</var> = </label>
+                            <output id="output_k" type="number">?.??</output>
+                            <text>;</text>
+                            <br>
+                            <label for="output_k_rc">Exponent <var>n</var> = </label>
+                            <output id="output_k_rc" type="number">?.??</output>
+                            <text>.</text>
+                        </fieldset>
+                    </td>
+                </tr><tr>
+                    <td>
+                        <fieldset id="fs_stats_analysis">
+                            <legend>Statistics</legend>
+                            <label for="outliers_filt">Outliers filtered: </label>
+                            <output id="outliers_filt" type="number">?</output>
+                            <br>
+                            <label for="mmm">Mean, median, mode: </label>
+                            <output id="mmm">??, ??, ??</output>
+                            <br>
+                            <label for="stddev">Deviation <var>σ</var>:</label>
+                            <output id="stddev" type="number">??</output>
+                            <br>
+                            <label for="stddev_m">Deviation <var>σ</var>*range <var>r</var>: </label>
+                            <output id="stddev_m" type="number">??</output>
+                        </fieldset>
+                    </td>
+                </tr></table>
+            </td>
+
+            <td>
+                <fieldset id="fs_curve">
+                    <legend>Curve</legend>
+                    <canvas id="canv" width="200" height="200"></canvas>
+                </fieldset>
+            </td>
+
+
+            <td style="width: 60%;">
+                <fieldset id="fs_curvedgrades">
+                    <legend>Final Grades</legend>
+                    <table id="finalgradetable">
+                        <tr class="gt">
+                            <th class="gt">Student</th>
+                            <th class="gt">Previous Grade</th>
+                            <th class="gt">Curved Grade</th>
+                        </tr>
+                    </table>
+                </fieldset>
+            </td>
+            
+
+        </tr></table></fieldset>
+    </body>
+</html>
